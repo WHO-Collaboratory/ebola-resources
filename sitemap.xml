@@ -1,61 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="http://localhost:3000/sitemap_style.xsl" ?>
+<?xml-stylesheet type="text/xsl" href="http://pre.render/sitemap_style.xsl" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>http://localhost:3000</loc>
+    <loc>http://pre.render</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/evidence-synthesis</loc>
+    <loc>http://pre.render/evidence-synthesis</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/outbreak-size</loc>
+    <loc>http://pre.render/outbreak-size</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/risk-of-spread</loc>
+    <loc>http://pre.render/risk-of-spread</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/situation-updates</loc>
+    <loc>http://pre.render/situation-updates</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/tools</loc>
+    <loc>http://pre.render/tools</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/dashboards</loc>
+    <loc>http://pre.render/dashboards</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/therapeutics-and-vaccines</loc>
+    <loc>http://pre.render/therapeutics-and-vaccines</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/evidence-trackers</loc>
+    <loc>http://pre.render/evidence-trackers</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/data</loc>
+    <loc>http://pre.render/data</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/linelist</loc>
+    <loc>http://pre.render/linelist</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/mobility</loc>
+    <loc>http://pre.render/mobility</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/epidemiological-parameter-estimates-2</loc>
+    <loc>http://pre.render/epidemiological-parameter-estimates-2</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/humanitarian</loc>
+    <loc>http://pre.render/humanitarian</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/analytical-questions</loc>
+    <loc>http://pre.render/analytical-questions</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/community-meetings</loc>
+    <loc>http://pre.render/community-meetings</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/contributing</loc>
+    <loc>http://pre.render/contributing</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/formatting-guide</loc>
+    <loc>http://pre.render/formatting-guide</loc>
   </url>
   <url>
-    <loc>http://localhost:3000/maintainers</loc>
+    <loc>http://pre.render/maintainers</loc>
   </url>
 </urlset>
